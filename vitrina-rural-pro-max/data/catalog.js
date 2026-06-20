@@ -52,5 +52,23 @@ export const catalog = [
     description: "Actividad para promover danza, música, gastronomía y participación juvenil mediante una web atractiva.",
     tags: ["cultura", "festival", "juventud"],
     image: "img/item-festival.svg"
+  },
+  {
+    id: 7,
+    title: "Miel y panela del valle",
+    category: "productos",
+    location: "Asociación Apícola",
+    description: "Producto local para exhibir procesos, sellos de origen y presentación comercial en una vitrina digital.",
+    tags: ["miel", "panela", "origen"],
+    image: "img/item-cafe.svg"
+  },
+  {
+    id: 8,
+    title: "Cocina viva del territorio",
+    category: "experiencias",
+    location: "Centro comunitario",
+    description: "Taller vivencial para compartir recetas tradicionales, memoria gastronómica y turismo cultural.",
+    tags: ["gastronomía", "taller", "memoria"],
+    image: "img/item-festival.svg"
   }
 ];

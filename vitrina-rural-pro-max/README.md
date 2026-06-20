@@ -1,6 +1,6 @@
 # Vitrina Rural Plus
 
-Proyecto web avanzado, visual y totalmente editable para estudiantes que necesitan practicar **modificación de páginas existentes, personalización visual, ajuste de scripts y pruebas funcionales**.
+Proyecto web visual, editable y listo para portafolio, pensado para practicar la modificación de páginas existentes, la personalización visual, el ajuste de scripts y las pruebas funcionales.
 
 ## Objetivo
 Este proyecto fue creado para que el estudiante pueda:

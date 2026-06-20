@@ -7,7 +7,7 @@
   <title>Vitrina Rural Plus</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
@@ -21,7 +21,7 @@
         </div>
       </a>
 
-      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav">
         <span></span>
         <span></span>
         <span></span>
@@ -42,7 +42,7 @@
           <span class="badge">Semana 7 · Modificación, personalización y ajuste</span>
           <h1>Una vitrina digital lista para estudiar, personalizar, ejecutar y mostrar en GitHub.</h1>
           <p>
-            Este proyecto fue diseñado para que los estudiantes no solo vean código, sino que lo entiendan,
+            Este proyecto está pensado para que los estudiantes no solo vean código, sino que lo entiendan,
             lo modifiquen, lo prueben y lo conviertan en una pieza sólida de portafolio.
           </p>
 
@@ -71,7 +71,7 @@
                 <span>Categorías</span>
               </article>
               <article>
-                <strong id="statEvents">4</strong>
+                <strong id="statEvents">0</strong>
                 <span>Eventos</span>
               </article>
             </div>
@@ -89,11 +89,11 @@
           <div>
             <span class="eyebrow">Catálogo interactivo</span>
             <h2>Explora iniciativas destacadas</h2>
-            <p>Usa el buscador y los filtros para navegar por productos, servicios y experiencias.</p>
+            <p>Usa el buscador y los filtros para navegar por productos, servicios, eventos y experiencias.</p>
           </div>
           <div class="search-panel glass">
             <label for="searchInput" class="visually-hidden">Buscar iniciativas</label>
-            <input type="search" id="searchInput" placeholder="Buscar por nombre o categoría..." />
+            <input type="search" id="searchInput" placeholder="Buscar por nombre, lugar o etiqueta..." />
             <select id="categoryFilter" aria-label="Filtrar por categoría">
               <option value="all">Todas las categorías</option>
             </select>
@@ -101,7 +101,7 @@
         </div>
 
         <div class="chips" id="chipContainer"></div>
-        <div class="cards-grid" id="cardsGrid"></div>
+        <div class="cards-grid" id="cardsGrid" aria-live="polite"></div>
         <p class="empty-state hidden" id="emptyState">No se encontraron resultados. Cambia el filtro o escribe otra búsqueda.</p>
       </section>
 
@@ -216,20 +216,20 @@
           <form class="contact-form glass" id="contactForm" novalidate>
             <div class="form-row">
               <label for="name">Nombre completo</label>
-              <input type="text" id="name" name="name" placeholder="Escribe tu nombre" />
+              <input type="text" id="name" name="name" placeholder="Escribe tu nombre" autocomplete="name" />
               <small class="error" id="errorName"></small>
             </div>
 
             <div class="form-row">
               <label for="email">Correo electrónico</label>
-              <input type="email" id="email" name="email" placeholder="nombre@correo.com" />
+              <input type="email" id="email" name="email" placeholder="nombre@correo.com" autocomplete="email" />
               <small class="error" id="errorEmail"></small>
             </div>
 
             <div class="form-row two-columns">
               <div>
                 <label for="phone">Teléfono</label>
-                <input type="tel" id="phone" name="phone" placeholder="3001234567" />
+                <input type="tel" id="phone" name="phone" placeholder="3001234567" autocomplete="tel" />
                 <small class="error" id="errorPhone"></small>
               </div>
               <div>
@@ -265,7 +265,7 @@
       </div>
       <div>
         <span>Archivos incluidos</span>
-        <p>index.html · styles.css · app.js · data.js · README · guía técnica</p>
+        <p>index.html · styles.css · app.js · catalog.js · README · guía técnica</p>
       </div>
       <div>
         <span>Listo para adaptar</span>
